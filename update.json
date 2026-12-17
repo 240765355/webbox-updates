@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0",
+  "versionCode": 14,
+  "versionName": "1.1",
   "notes": {
-    "zh": "网页盒子正式版 1.0：联网更新上线，打开应用自动检查新版，点击即可下载安装；关于页新增完整功能介绍",
-    "en": "WebBox 1.0 is here: online updates are live — the app checks for a new version on open and you can download and install it with a tap; the About page now includes a full feature guide"
+    "zh": "修复部分应用安装包无效无法安装的问题；带端口的网址地址显示完整，安装失败会提示具体原因",
+    "en": "Fixes some apps failing to install with an invalid package error; URLs with a port now display in full, and install failures show the specific reason"
   },
   "apkUrl": "https://raw.githubusercontent.com/240765355/webbox-updates/main/webbox.apk",
-  "sha256": "4f341108bc2a1f3f19013a494745db4a027dedeb42becbab861f2b6a4e8a0858",
-  "size": 938815
+  "sha256": "12be00711cccc0b97ede4c0e93fd6a632457d3e300601e6b1b17b55b257e175d",
+  "size": 955199
 }
