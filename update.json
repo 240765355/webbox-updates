@@ -1,0 +1,11 @@
+{
+  "versionCode": 12,
+  "versionName": "1.0",
+  "notes": {
+    "zh": "网页盒子正式版 1.0：联网更新上线，打开应用自动检查新版，点击即可下载安装；关于页新增完整功能介绍",
+    "en": "WebBox 1.0 is here: online updates are live — the app checks for a new version on open and you can download and install it with a tap; the About page now includes a full feature guide"
+  },
+  "apkUrl": "https://raw.githubusercontent.com/240765355/webbox-updates/main/webbox.apk",
+  "sha256": "4f341108bc2a1f3f19013a494745db4a027dedeb42becbab861f2b6a4e8a0858",
+  "size": 938815
+}
